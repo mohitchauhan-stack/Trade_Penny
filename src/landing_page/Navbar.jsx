@@ -1,10 +1,16 @@
+import { Link } from "react-router-dom";
+
 const Navbar = () => {
   return (
     <div className="container">
       <nav class="navbar navbar-expand-lg bg-light bg-body-tertiary  px-5">
-        <a class="navbar-brand" href="#">
-          <img src="media/TradePenny.png" alt="" style={{ width: "30%" }} />
-        </a>
+        <Link class="navbar-brand" to="/">
+          <img
+            src="media/TradePenny.png"
+            alt=""
+            style={{ width: "30%", cursor: "pointer" }}
+          />
+        </Link>
         <button
           class="navbar-toggler"
           type="button"
@@ -20,29 +26,29 @@ const Navbar = () => {
           <form class="d-flex">
             <ul class="navbar-nav">
               <li class="nav-item">
-                <a class="nav-link" href="#">
+                <Link class="nav-link" to="/signup">
                   Sign up
-                </a>
+                </Link>
               </li>
               <li class="nav-item">
-                <a class="nav-link" href="#">
+                <Link class="nav-link" to="/about">
                   About
-                </a>
+                </Link>
               </li>
               <li class="nav-item">
-                <a class="nav-link" href="#">
+                <Link class="nav-link" to="/product">
                   Products
-                </a>
+                </Link>
               </li>
               <li class="nav-item">
-                <a class="nav-link" href="#">
+                <Link class="nav-link" to="/pricing">
                   Pricing
-                </a>
+                </Link>
               </li>
               <li class="nav-item">
-                <a class="nav-link" href="#">
+                <Link class="nav-link" to="/support">
                   Support
-                </a>
+                </Link>
               </li>
             </ul>
           </form>
