@@ -1,10 +1,12 @@
-import { StrictMode } from "react";
 import { createRoot } from "react-dom/client";
+import { BrowserRouter, Route, Routes } from "react-router-dom";
 import "./index.css";
 import HomePage from "./landing_page/home/HomePage";
 
 createRoot(document.getElementById("root")).render(
-  <StrictMode>
-    <HomePage />
-  </StrictMode>,
+  <BrowserRouter>
+    <Routes>
+      <Route path="/" element={<HomePage />}></Route>
+    </Routes>
+  </BrowserRouter>,
 );

@@ -15,15 +15,15 @@ const Pricing = () => {
         <div className="col-xl-2"></div>
         <div className="col-xl-6 mt-4">
           <div className="row text-center">
-            <div className="col-xl-4 border">
+            <div className="col-xl-4 border p-4 mt-1">
               <h1>₹0</h1>
               <p>Free account opening</p>
             </div>
-            <div className="col-xl-4 border">
+            <div className="col-xl-4 border p-4 mt-1">
               <h1>₹0</h1>
               <p>Free equity delivery and direct mutual funds</p>
             </div>
-            <div className="col-xl-4 border">
+            <div className="col-xl-4 border p-4 mt-1">
               <h1>₹20</h1>
               <p>Intraday and F&O</p>
             </div>

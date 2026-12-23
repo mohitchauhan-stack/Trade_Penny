@@ -2,7 +2,7 @@ const Education = () => {
   return (
     <div className="container my-5 p-5">
       <div className="row">
-        <div className="col-xl-6 my-3">
+        <div className="col-xl-6 col-sm-12 my-3">
           <img src="media/education.svg" alt="" />
         </div>
         <div className="col-xl-6 mt-4">

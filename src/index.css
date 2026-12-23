@@ -1,0 +1,12 @@
+.navbar {
+  height: 60px;
+}
+
+.nav-item {
+  width: 90px;
+  margin-right: 0.5rem;
+}
+
+.footer_link {
+  text-decoration: none;
+}
